@@ -83,3 +83,7 @@ The firmware is written with ESP-IDF and connects to Home Assistant over MQTT, w
 - [ ] Build and test
 - [ ] Publish firmware
 - [ ] Encoder board and enclosure
+
+## License
+
+This hardware is licensed under the [CERN Open Hardware Licence Version 2 – Strongly Reciprocal](LICENSE) (CERN-OHL-S-2.0). You can use, modify, make and sell it, as long as you share your changes under the same licence.
